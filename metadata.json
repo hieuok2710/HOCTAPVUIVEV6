@@ -1,0 +1,5 @@
+{
+  "name": "HỌC TẬP VUI VẺ 0.0.6 hoanchinh",
+  "description": "An advanced and visually appealing quiz application that uses AI to generate dynamic questions for various grade levels. It features user authentication, a leaderboard, admin controls, and auto-save functionality for in-progress quizzes.",
+  "requestFramePermissions": []
+}
